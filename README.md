@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
-![Quera](https://img.shields.io/badge/Quera%20Score-100%2F100-brightgreen)
 
 A machine learning classification project that uses the **K-Nearest Neighbors (KNN)** algorithm to distinguish between two varieties of pistachios: **Kirmizi** and **Siirt**.
 
@@ -54,8 +53,6 @@ This project was completed as a practical exercise in the **Advanced Machine Lea
 **Course:** [Advanced Machine Learning – Quera College](https://quera.org/college/landpage/9516/advanced-machine-learning)
 
 **Exercise:** Pistachio Classification (KNN)
-
-**Quera Evaluation Score:** 100/100
 
 The implementation in this repository is my own work, developed as part of the course exercises.
 

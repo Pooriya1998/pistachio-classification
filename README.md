@@ -218,15 +218,6 @@ The model was evaluated using the Weighted F1-score on a stratified validation s
 | Correct predictions | 297 |
 | Incorrect predictions | 47 |
 
-### Quera Evaluation
-
-| Evaluation | Result |
-|---|---:|
-| Quera Automated Grading | **100/100** |
-
-The Quera grade represents the result of the submitted exercise, while the 87.12% score represents the model's performance on the local validation split. These are two different evaluations.
-
-**Note:** The test dataset does not contain ground-truth labels, so its classification performance cannot be calculated from the provided files.
 
 ---
 
